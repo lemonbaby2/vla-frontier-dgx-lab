@@ -1,0 +1,36 @@
+==STATUS==
+{
+  "updated_at": "2026-12-05 04:57:44",
+  "phase": "smoke",
+  "started_at": "2026-12-05 04:57:44"
+}
+==LATEST==
+{
+  "generated_at": "2026-12-05 05:02:47",
+  "phase": "smoke",
+  "arm": null,
+  "samples": 25,
+  "first_loss": 0.474,
+  "last_loss": 0.474,
+  "min_loss": 0.253,
+  "last_lr": 1.9e-06,
+  "last_grdn": 1.851,
+  "steps_current": 100,
+  "steps_total": 100000,
+  "system": {
+    "mem_total_mb": 124609,
+    "mem_used_mb": 48302,
+    "mem_available_mb": 76307,
+    "load1": 9.88,
+    "gpu_util_pct": 94.0,
+    "nuclio_healthy": 1,
+    "cvat_up": 17
+  },
+  "alerts": [
+    "2026-12-05 04:57:47 nuclio healthy=1 (expected 4)",
+    "2026-12-05 05:02:47 nuclio healthy=1 (expected 4)"
+  ]
+}
+==LOGTAIL==
+/home/nvidia/vla-8h/logs/train_smoke.log
+04,  1.86s/step]Training:   0%|          | 228/100000 [07:08<51:18:01,  1.85s/step]Training:   0%|          | 229/100000 [07:10<51:56:06,  1.87s/step]Training:   0%|          | 230/100000 [07:11<51:30:27,  1.86s/step]Training:   0%|          | 231/100000 [07:13<51:49:06,  1.87s/step]Training:   0%|          | 232/100000 [07:15<51:35:19,  1.86s/step]Training:   0%|          | 233/100000 [07:17<51:25:31,  1.86s/step]Training:   0%|          | 234/100000 [07:19<51:36:51,  1.86s/step]Training:   0%|          | 235/100000 [07:21<51:46:09,  1.87s/step]Training:   0%|          | 236/100000 [07:23<51:28:22,  1.86s/step]Training:   0%|          | 237/100000 [07:24<51:40:07,  1.86s/step]Training:   0%|          | 238/100000 [07:26<51:41:52,  1.87s/step]Training:   0%|          | 239/100000 [07:28<51:58:10,  1.88s/step]Training:   0%|          | 240/100000 [07:30<51:57:41,  1.88s/step]
