@@ -1,0 +1,65 @@
+{
+  "experiment": "smolvla_pretrained_action_chunk_GB10",
+  "host": "spark-1fa0",
+  "device": "cuda",
+  "torch": "2.11.0+cu130",
+  "gpu": "NVIDIA GB10",
+  "model": "lerobot/smolvla_base",
+  "params_M": 450.05,
+  "input_features": {
+    "observation.state": [
+      6
+    ],
+    "observation.images.camera1": [
+      3,
+      256,
+      256
+    ],
+    "observation.images.camera2": [
+      3,
+      256,
+      256
+    ],
+    "observation.images.camera3": [
+      3,
+      256,
+      256
+    ]
+  },
+  "chunk_shape": [
+    1,
+    50,
+    6
+  ],
+  "action_sample": [
+    [
+      -0.3163672685623169,
+      1.0284653902053833,
+      0.1473110020160675,
+      1.0434455871582031,
+      -0.7927783727645874,
+      -0.603769838809967
+    ],
+    [
+      -0.193761944770813,
+      1.0068541765213013,
+      0.18457062542438507,
+      0.9825562834739685,
+      -0.818740725517273,
+      -0.6153697967529297
+    ],
+    [
+      -0.20172478258609772,
+      1.0301990509033203,
+      0.13810113072395325,
+      0.9815284013748169,
+      -0.7825628519058228,
+      -0.6013287305831909
+    ]
+  ],
+  "finite": true,
+  "forward_sec": 0.7,
+  "load_sec": 20.4,
+  "instruction": "Pick up the red block.",
+  "status": "PASS"
+}
