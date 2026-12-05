@@ -1,0 +1,29 @@
+{
+  "generated_at": "2026-12-05 14:06:53",
+  "phase": "done",
+  "arm": null,
+  "samples": 59,
+  "first_loss": 0.445,
+  "last_loss": 0.239,
+  "min_loss": 0.223,
+  "last_lr": 2.5e-06,
+  "last_grdn": 1.406,
+  "steps_current": 2964,
+  "steps_total": 2964,
+  "system": {
+    "mem_total_mb": 124609,
+    "mem_used_mb": 62870,
+    "mem_available_mb": 61739,
+    "load1": 6.42,
+    "gpu_util_pct": 11.0,
+    "nuclio_healthy": 1,
+    "cvat_up": 17
+  },
+  "alerts": [
+    "2026-12-05 13:46:53 nuclio healthy=1 (expected 4)",
+    "2026-12-05 13:51:53 nuclio healthy=1 (expected 4)",
+    "2026-12-05 13:56:53 nuclio healthy=1 (expected 4)",
+    "2026-12-05 14:01:53 nuclio healthy=1 (expected 4)",
+    "2026-12-05 14:06:53 nuclio healthy=1 (expected 4)"
+  ]
+}
