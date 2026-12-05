@@ -1,0 +1,17 @@
+[2026-12-05 05:51:26] === ORCHESTRATOR START ===
+[2026-12-05 05:53:46] weights ready
+[2026-12-05 05:53:46] START smoke attempt=0 steps=100000 budget=1800s
+[2026-12-05 06:23:46] TIMEOUT smoke -> graceful SIGTERM
+[2026-12-05 06:23:46] DONE smoke rc=124 losses=17 last=0.287 steps=855
+[2026-12-05 06:23:46] SMOKE OK speed=0.475 step/s -> 2964 steps per arm
+[2026-12-05 06:23:47] START A_ki attempt=0 steps=2964 budget=6750s
+[2026-12-05 08:03:18] DONE A_ki rc=0 losses=59 last=0.218 steps=2964
+[2026-12-05 08:03:18] START B_lm attempt=0 steps=2964 budget=6750s
+[2026-12-05 09:21:40] DONE B_lm rc=-15 losses=32 last=0.206 steps=1600
+[2026-12-05 09:21:40] arm B_lm rc=-15 unexpected; continuing to next arm
+[2026-12-05 09:21:40] START C_mstd attempt=0 steps=2964 budget=6750s
+[2026-12-05 09:51:42] DONE C_mstd rc=-15 losses=14 last=0.489 steps=709
+[2026-12-05 09:51:42] arm C_mstd rc=-15 unexpected; continuing to next arm
+[2026-12-05 09:51:42] START D_beta attempt=0 steps=2964 budget=6750s
+[2026-12-05 11:29:23] DONE D_beta rc=0 losses=59 last=0.239 steps=2964
+[2026-12-05 11:29:23] === ORCHESTRATOR DONE ===
